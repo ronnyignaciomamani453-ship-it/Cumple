@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¡Feliz Cumpleaños, Hannita! • Edición Mágica y Saiyan ✨🐉</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Cinzel:wght@600;700&family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Pantalla de Bienvenida -->
+  <div id="welcome-screen" class="welcome-overlay">
+    <div class="welcome-card">
+      <span class="sparkle">🔔🐉⚡</span>
+      <h1>Bolsillo Mágico Activado</h1>
+      <p>Sube el volumen, invoca tu Ki y agita tu varita para abrir este regalo</p>
+      <button id="start-btn" class="btn-primary">¡Abrir Regalo Mágico! ✨</button>
+    </div>
+  </div>
+
+  <audio id="bg-music" loop>
+  <source src="assets/musica/mi-corazon-encantado.mp3" type="audio/mpeg">
+  Tu navegador no soporta el elemento de audio.
+</audio>
+
+  <button id="music-toggle" class="music-btn hidden" title="Pausar/Reproducir música">
+    🐉 <span id="music-status">Ki Activo</span>
+  </button>
+
+  <!-- Contenedor principal -->
+  <main id="main-content" class="hidden">
+
+    <!-- Hero / Encabezado -->
+    <header class="hero">
+      <div class="floating-bg" id="particles-container"></div>
+      <div class="hero-content">
+        <p class="subtitle">9 de Diciembre • Edición Especial: Doraemon × Dragon Ball × Harry Potter</p>
+        <h1 class="title">¡Feliz Cumpleaños, <span id="her-name">Hannita</span>!</h1>
+        <p class="hero-desc">
+          Ni el bolsillo mágico de Doraemon, ni las 7 Esferas del Dragón, ni todos los hechizos de Hogwarts se comparan con la magia de tenerte en mi vida.
+        </p>
+      </div>
+    </header>
+
+    <!-- Sección: Pergamino / Contador -->
+    <section class="section container">
+      <div class="card letter-card">
+        <h2>Pergamino de Cumpleaños 📜✨</h2>
+        <p class="letter-text">
+          Hoy celebramos tu cumpleaños y quiero desearte un nuevo año lleno de aventuras épicas, deseos cumplidos y mucha alegría.
+          Gracias por ser mi compañera en cada misión, por iluminar mis días como un *Lumos* en la oscuridad y por hacer que cada momento contigo sea inolvidable. ¡Feliz cumpleaños, Hannita!
+        </p>
+
+        <div class="counter-box">
+          <h3>Nivel de Sincronía y Tiempo Juntos:</h3>
+          <div class="counter-grid" id="love-counter">
+            <div class="time-unit"><span id="days">0</span><small>Días</small></div>
+            <div class="time-unit"><span id="hours">0</span><small>Horas</small></div>
+            <div class="time-unit"><span id="minutes">0</span><small>Minutos</small></div>
+            <div class="time-unit"><span id="seconds">0</span><small>Segundos</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección: Galería de 12 Fotos (Recuerdos Encantados) -->
+    <section class="section container">
+      <h2 class="section-title">Álbum de Recuerdos Encantados 📸🔮</h2>
+      <p class="section-subtitle">Toca o pasa el cursor sobre cada recuerdo para revelar el hechizo/nota detrás</p>
+
+      <div class="gallery-grid" id="gallery-container">
+        <!-- Generado desde script.js -->
+      </div>
+    </section>
+
+    <!-- Espacio reservado para los futuros mini-juegos -->
+    <section id="minigames-placeholder" class="section container">
+      <!-- Aquí añadiremos los mini-juegos cuando los elijas -->
+    </section>
+
+    <!-- Sección: Cuponera de 8 Vales (Inventos & Deseos) -->
+    <section class="section container">
+      <h2 class="section-title">Inventos, Esferas y Vales Mágicos 🎟️🔔</h2>
+      <p class="section-subtitle">Toca "Canjear" para activar cada vale cuando tú lo decidas</p>
+
+      <div class="vouchers-grid" id="vouchers-container">
+        <!-- Generado desde script.js -->
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Creado con ❤️, un poco de Ki y magia para Hannita • 9 de Diciembre</p>
+    </footer>
+
+  </main>
+
+  <!-- Modal Tematizado para Confirmar Canje -->
+  <div id="redeem-modal" class="modal-overlay hidden">
+    <div class="modal-card">
+      <span id="modal-icon" class="modal-icon">🐉</span>
+      <h3>¿Invocar este deseo?</h3>
+      <p id="modal-text">¿Segura que quieres canjear este vale?</p>
+      <div class="modal-actions">
+        <button id="modal-cancel" class="btn-secondary">Todavía no</button>
+        <button id="modal-confirm" class="btn-primary">¡Sí, canjear! ✨</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
